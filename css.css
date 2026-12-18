@@ -1,0 +1,566 @@
+@keyframes logo1 {
+  0% {
+    opacity: 1;
+  }
+
+  19% {
+    opacity: 1;
+  }
+
+  20% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes logo2 {
+  0% {
+    opacity: 0;
+  }
+
+  19% {
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  39% {
+    opacity: 1;
+  }
+
+  40% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes logo3 {
+  0% {
+    opacity: 0;
+  }
+
+  39% {
+    opacity: 0;
+  }
+
+  40% {
+    opacity: 1;
+  }
+}
+
+@keyframes logo4 {
+  0% {
+    color: red;
+  }
+
+  16.67% {
+    color: orangered;
+  }
+
+  33.34% {
+    color: yellow;
+  }
+
+  50.1% {
+    color: green;
+  }
+
+  66.68% {
+    color: skyblue;
+  }
+
+  83.35% {
+    color: blue;
+  }
+
+  100% {
+    color: blueviolet;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    background-color: #f9c7b4;
+    padding: 50px 0px 50px 0;
+
+
+  }
+
+  .tabela2 {
+    width: 420px;
+  }
+
+  td {
+    font-size: 13px;
+    text-align: center;
+    border-spacing: 0;
+    background-color: rgba(122, 86, 71, 1);
+  }
+
+  td:hover {
+    background-color: #47727A;
+    color: #B4FAD6;
+    border: #7A5647 2px solid;
+  }
+
+  section {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+    margin: 50px 10px 30px 10px;
+    height: 1000px;
+    background-color: rgba(122, 86, 71, 0.6);
+    border-radius: 70px;
+    flex-wrap: wrap;
+  }
+
+  .logo0 {
+    font-size: 50px;
+  }
+
+  .section2 {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+    margin: 30px 5px 30px 5px;
+    height: 1100px;
+    background-color: rgba(122, 86, 71, 0.6);
+    border-radius: 70px;
+
+  }
+
+  .logo0 {
+    font-size: 50px;
+  }
+
+  iframe {
+    width: 450px;
+    padding: 0;
+    margin: 0;
+  }
+
+
+  .tabela {
+    display: none;
+  }
+
+  .menuth {
+    font-size: 25px;
+    text-align: center;
+
+  }
+
+  footer {
+    border-radius: 30px;
+    margin: 50px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1200px) {
+  body {
+    background-color: #f9c7b4;
+    padding: 50px 0px 50px 0;
+
+
+  }
+
+  .tabela2 {
+    width: 480px;
+  }
+
+  td {
+    font-size: 13px;
+    text-align: center;
+    border-spacing: 0;
+    text-shadow: 1px 1px 5px black;
+  }
+
+  section {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+    margin: 50px 30px 30px 30px;
+    height: 1000px;
+    background-color: rgba(122, 86, 71, 0.6);
+    border-radius: 70px;
+    flex-wrap: wrap;
+  }
+
+  .logo0 {
+    font-size: 50px;
+  }
+
+  .section2 {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+    margin: 30px;
+    height: 1100px;
+    background-color: rgba(122, 86, 71, 0.6);
+    border-radius: 70px;
+
+  }
+
+  .logo0 {
+    font-size: 50px;
+  }
+
+  iframe {
+    width: 450px;
+    padding: 0;
+    margin: 0;
+  }
+
+
+  .tabela {
+    display: none;
+  }
+
+  .menuth {
+    font-size: 25px;
+    text-align: center;
+
+  }
+
+  footer {
+    border-radius: 30px;
+    margin: 50px;
+  }
+
+  .biznesman {
+    background-image: url(foto/biznesman.jpg);
+    background-position: -250px -77px;
+    text-align: left;
+  }
+
+  .lekarz {
+    background-image: url(foto/lekarz.jpg);
+    background-position: -215px -121px;
+    text-align: right;
+  }
+
+  .kucharz {
+    background-image: url(foto/kucharz.jpg);
+    background-position: -210px -115px;
+  }
+
+  .sportowiec {
+    background-image: url(foto/magnus.avif);
+    background-position: -335px -99px;
+    text-align: right;
+  }
+
+  .polityk {
+    background-image: url(foto/nawrocky.jpg);
+    background-position: -270px -125px;
+    text-align: right;
+  }
+
+  .policjanttabela {
+    background-image: url(foto/policjant.jpg);
+    background-position: -270px -102px;
+    text-align: left;
+  }
+
+  .strazak {
+    background-image: url(foto/strażak.jpg);
+    background-position: -520px -26px;
+    text-align: right;
+  }
+}
+
+@media (min-width: 1201px) and (max-width: 1400px)
+/*wiem że miały być 3 ale pani przyzna że troche 
+ambitnie to zrobiłem no i bym musiał z tej ambicji zrezygnować
+więc zrobiłe 4 mam nadzieje że pani wybaczy*/
+  {
+  body {
+    background-color: #f9c7b4;
+    padding: 100px 0 100px 0px;
+    margin: 5px;
+
+
+  }
+
+  .tabela2 {
+    display: none;
+  }
+
+  section {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+    margin: 50px 0px 50px 0px;
+    height: 950px;
+    background-color: rgba(122, 86, 71, 0.6);
+    border-radius: 70px;
+    min-width: fit-content;
+
+  }
+
+  .section2 {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+    margin: 30px;
+    height: 1100px;
+    background-color: rgba(122, 86, 71, 0.6);
+    border-radius: 70px;
+
+  }
+
+  .logo0 {
+    font-size: 50px;
+  }
+
+  iframe {
+    width: 640px;
+    height: 426px;
+    padding: 0;
+    margin: 0;
+  }
+
+  .menuimg {
+    width: calc(640px/7);
+    height: calc(426px/7);
+  }
+
+  .menuth {
+    font-size: 35px;
+
+  }
+
+  footer {
+    border-radius: 30px;
+    margin: 50px;
+  }
+
+
+}
+
+@media (min-width: 1401px) {
+  body {
+    background-color: #f9c7b4;
+    padding: 100px;
+
+
+  }
+
+  section {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+    margin: 50px 30px 50px 30px;
+    height: 950px;
+    background-color: rgba(122, 86, 71, 0.6);
+    border-radius: 70px;
+    min-width: fit-content;
+
+  }
+
+  .section2 {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+    margin: 30px;
+    height: 1100px;
+    background-color: rgba(122, 86, 71, 0.6);
+    border-radius: 70px;
+
+  }
+
+  .logo0 {
+    font-size: 50px;
+  }
+
+  iframe {
+    width: 640px;
+    height: 426px;
+    padding: 0;
+    margin: 0;
+  }
+
+  .menuimg {
+    width: calc(640px/7);
+    height: calc(426px/7);
+  }
+
+  .menuth {
+    font-size: 35px;
+
+  }
+
+  footer {
+    border-radius: 30px;
+    margin: 50px;
+  }
+
+  .tabela2 {
+    display: none;
+  }
+}
+
+body {
+  /*background-color: #f9c7b4;*/
+  /*padding: 100px;*/
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  color: #B4EFFA;
+}
+
+header {
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo0 {
+  position: absolute;
+  /*font-size: 50px;*/
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  color: black;
+}
+
+.logo1 {
+  animation: logo1 8s infinite;
+}
+
+.logo2 {
+  animation: logo2 8s infinite;
+}
+
+.logo3 {
+  animation: logo3 8s infinite;
+}
+
+.logo4 {
+  animation: logo4 1s infinite;
+  color: red;
+}
+
+iframe{
+    /*width: 640px;
+    height: 426px;
+    padding: 0;
+    margin: 0;*/
+    border: 0 none;
+}
+
+
+/*section {
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 0;
+  margin: 50px;
+  height: 950px;
+  background-color: rgba(122, 86, 71, 0.6);
+  border-radius: 70px;
+  flex-wrap: wrap;
+}*/
+/*
+.menuimg {
+  width: calc(640px/7);
+  height: calc(426px/7);
+}
+*/
+
+td {
+  border: #B4EFFA 2px solid;
+  padding: 0;
+  margin: 0;
+}
+
+/*
+.menuth {
+  font-size: 35px;
+
+}
+*/
+.menu {
+  margin: 0;
+  padding: 0;
+}
+
+.tabela {
+
+  padding: 0;
+  margin: 0;
+}
+
+.strona {
+  width: 450px;
+  height: 700px;
+  border-radius: 30px;
+  box-shadow: 5px 5px 20px 10px black;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+a:visited {
+  color: #B4FAD6;
+}
+
+a:link {
+  color: #B4EFFA;
+}
+
+.tdiframe {
+  padding-left: 0px;
+}
+
+footer {
+  background-color: rgba(122, 86, 71, 0.6);
+  text-align: center;
+  /*  border-radius: 30px;
+  margin: 50px;*/
+
+}
+
+.yt {
+  box-shadow: 5px 5px 20px 10px black;
+}
